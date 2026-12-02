@@ -34,9 +34,7 @@ A **cron job** is an individual task (e.g., running scripts, executing commands,
 
 # Cronjob Format
 
-| ![](https://linuxhandbook.com/content/images/2020/06/crontab-explanation.png) |
-| :-: |
-| <sub>Source: [Linux Handbook](https://linuxhandbook.com/crontab/)</sub> |
+![](https://linuxhandbook.com/content/images/2020/06/crontab-explanation.png "Source: [Linux Handbook](https://linuxhandbook.com/crontab/)")
 
 ```bash
 * * * * * command_to_execute
