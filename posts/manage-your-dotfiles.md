@@ -53,7 +53,7 @@ The only dependency is git.
 
 ## Track $HOME Directory with Git
 
-Since all the dotfiles resides in $home by default, I can just `git init` in my $home folder, ignore all files by default and keep a whitelist of dotfiles I want to backup in .gitignore.
+Since all the dotfiles resides in `$home` by default, I can just `git init` in my `$home` folder, ignore all files by default and keep a whitelist of dotfiles I want to backup in .gitignore.
 
 ```text
 *    # ignores everything
