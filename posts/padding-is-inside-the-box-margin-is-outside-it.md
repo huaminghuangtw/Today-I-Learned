@@ -33,7 +33,7 @@ That is the whole distinction, and it means the two are not interchangeable when
 I had a decorative link wrapping a single glyph:
 
 ```html
-<a href="/og.png" class="py-12">𖥸</a>
+<a href="/index.png" class="py-12">𖥸</a>
 ```
 
 It looked like vertical breathing room around the glyph. It was actually a 124px-tall box around 28px of text, because vertical padding on an inline element doesn't push the line apart — it overflows and inflates the border box.
@@ -47,7 +47,7 @@ Nothing looked wrong on the page. What broke was everything that measures the el
 The fix moved the space outside the box and shrank the box to its content:
 
 ```html
-<a href="/og.png" class="my-12 block w-fit">𖥸</a>
+<a href="/index.png" class="my-12 block w-fit">𖥸</a>
 ```
 
 `my-12` is now the gap, and the box is the glyph again.
