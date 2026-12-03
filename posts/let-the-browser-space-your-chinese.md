@@ -1,11 +1,12 @@
 ---
 title: Let the Browser Space Your Chinese
 created: 2026-12-01
+modified: 2026-12-02
 draft: true
 sources:
+  - https://developer.mozilla.org/en-US/docs/Web/CSS/hanging-punctuation
   - https://developer.mozilla.org/en-US/docs/Web/CSS/text-autospace
   - https://developer.mozilla.org/en-US/docs/Web/CSS/text-spacing-trim
-  - https://developer.mozilla.org/en-US/docs/Web/CSS/hanging-punctuation
   - https://drafts.csswg.org/css-text-4/
 ---
 
