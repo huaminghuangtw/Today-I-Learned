@@ -1,12 +1,12 @@
 ---
 title: Turn Thinking Off on a Reasoning Model, or It Answers Nothing
 created: 2026-11-29
-modified: 2026-11-29
+modified: 2026-12-02
 draft: true
 sources: []
 ---
 
-Today I learned that a "reasoning" model can spend its whole answer allowance just thinking, and then say nothing at all.
+Today I learned that a “reasoning” model can spend its whole answer allowance just thinking, and then say nothing at all.
 
 Think of a child doing sums on one small piece of paper. You ask for the answer. If the child writes out all their working first, the paper is full before they reach the answer, and you get a blank line where the number should be. The fix is not a bigger piece of paper for every question. The fix is to say: skip the working, just write the answer.
 
@@ -18,15 +18,15 @@ The prompt was fine. The model was busy thinking, and the thinking was being cou
 
 # The Budget Is Shared
 
-`max_tokens` does not mean "how long the answer may be". It means "how much the model may write in total". Thinking tokens are written text too.
+`max_tokens` does not mean “how long the answer may be”. It means “how much the model may write in total”. Thinking tokens are written text too.
 
-So a model that thinks first spends the answer's budget on its own notes. The JSON never gets started.
+So a model that thinks first spends the answer’s budget on its own notes. The JSON never gets started.
 
 Turning thinking off took the same call from 23 seconds and a failure to 3.5 seconds and clean JSON that matched the schema.
 
 # How to Say It
 
-Workers AI passes the model's own chat-template switches straight through:
+Workers AI passes the model’s own chat-template switches straight through:
 
 ```ts
 await env.AI.run('@cf/zai-org/glm-4.7-flash', {
@@ -46,4 +46,4 @@ My fallback attempt dropped the schema and the flag together. It was meant to be
 
 A fallback should change one thing, the schema, and keep the setting that made the model answer at all.
 
-**Key takeaway:** On a reasoning model, turn thinking off before asking for structured output, because the thinking shares the answer's token budget and can eat every token of it.
+**Key takeaway:** On a reasoning model, turn thinking off before asking for structured output, because the thinking shares the answer’s token budget and can eat every token of it.
