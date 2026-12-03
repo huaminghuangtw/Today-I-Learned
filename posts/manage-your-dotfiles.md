@@ -1,7 +1,7 @@
 ---
 title: How I Manage Dotfiles
 created: 2026-04-14
-modified: 2026-10-05
+modified: 2026-12-02
 draft: true
 sources: []
 ---
