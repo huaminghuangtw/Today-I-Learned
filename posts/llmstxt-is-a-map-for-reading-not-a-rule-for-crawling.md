@@ -1,7 +1,7 @@
 ---
 title: llms.txt is a map for reading, not a rule for crawling
 created: 2026-11-28
-modified: 2026-11-30
+modified: 2026-12-10
 sources:
   - https://frankknow.com/what-is-llms-txt
   - https://medium.com/@kaispriestersbach/the-llms-txt-is-dead-more-precisely-a-dud-ab7bee4f469c
@@ -73,10 +73,9 @@ v2 added the part that answers my original question. _Every page an agent might 
 
 Every major AI company publishes one for its own developer documentation, and the four I checked each use it differently.
 
-* **Perplexity** — <https://docs.perplexity.ai/llms.txt>
-* **OpenAI** — <https://developers.openai.com/llms.txt>
-* **Anthropic** — <https://platform.claude.com/docs/llms.txt>
-* **Gemini** — <https://aistudio.google.com/llms.txt>
+* **[OpenAI](https://developers.openai.com/)** — <https://developers.openai.com/llms.txt>
+* **[Anthropic](https://platform.claude.com/docs)** — <https://platform.claude.com/docs/llms.txt>
+* **[Gemini](https://aistudio.google.com/docs)** — <https://aistudio.google.com/llms.txt>
 
 # What `llms.txt` is not
 
@@ -84,15 +83,11 @@ It is not needed, and it is not required. There is no RFC,[^1] no standards body
 
 Nor is it an SEO [^2] or GEO [^3] play. No search engine treats the file as a ranking signal, and no AI bot has said it picks citations from it.
 
+---
+
+After researching the spec, I concluded that my site has no need for a `/llms.txt`. It is a personal site, not a developer documentation site, and it has no pages that an agent would need to read in a specific order. The posts are already short, self-contained, and easily navigable through the HTML itself.
+
 **Key takeaway:** `robots.txt` says who may read your site, `sitemap.xml` says where everything is, and `llms.txt` is a map for reading, not a rule for crawling.
-
-# So, does huam.ing get one?
-
-No — no `/llms.txt`, and no `.md` twin sitting beside each page.
-
-The one legitimate use I found is developer documentation: a place an agent needs a curated way into docs it will actually be asked about. huam.ing is a personal site — posts, notes, a handful of tools — and nobody points an agent at it expecting navigable docs back. No crawler is obliged to read a file I add for one either, so a map of pages an agent can already fetch as HTML buys nothing.
-
-That answers the question I opened with. `llms.txt` is a map for reading, not a rule for crawling — and this site has nothing that needs the map.
 
 [^1]: An RFC is an official rulebook entry for the internet: when something like HTTP or HTML becomes a standard, the document is published as a Request for Comments, and everyone is expected to follow it. `llms.txt` has no such paperwork — it is a proposal that caught on, so nothing forces anybody to read it.
 [^2]: = Search Engine Optimization
